@@ -60,10 +60,11 @@ pip install -r requirements.txt
 For the specific configurations utilized to obtain the principal experimental outcomes presented in the paper, kindly refer to the script "run_all.sh". To replicate these results, please execute the below command.
 
 ```shell
-sh ./tPatchGNN/scripts/run_all.sh
+cd tPatchGNN
+bash scripts/run_all.sh
 ```
 
-Example:
+Example (from the `tPatchGNN/` directory):
 
 ```shell
 python run_models.py \
@@ -72,7 +73,7 @@ python run_models.py \
     --patch_size {window_size_for_a_patch} \
     --stride {period_stride_for_patch_sliding} \
     --nhead {heads_in_Transformer} \
-    --tf_layer{number_of_layer_in_Transformer} \
+    --tf_layer {number_of_layer_in_Transformer} \
     --nlayer {num_of_layer_in_Time_Series_Model} \
     --te_dim {number_of_units_for_time_encoding} \
     --node_dim {number_of_units_for_node_vectors} \
